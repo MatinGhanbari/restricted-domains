@@ -93,7 +93,17 @@ jobs:
             tag="$base.$n"
           done
           rm -f dist/*.geosite.src
-          gh release create "$tag" dist/* --target "$GITHUB_SHA" --title "$tag" --notes "Built from domains.json at $GITHUB_SHA."
+          # GitHub rejects empty release assets. The archive contains every file.
+          python -c "import os, shutil; shutil.make_archive(os.path.join(os.environ['RUNNER_TEMP'], 'restricted-domains'), 'zip', 'dist')"
+          assets=("$RUNNER_TEMP/restricted-domains.zip")
+          for f in dist/*; do
+            if [ -s "$f" ]; then
+              assets+=("$f")
+            else
+              echo "Empty file $f: included only in the archive and the release branch."
+            fi
+          done
+          gh release create "$tag" "${assets[@]}" --target "$GITHUB_SHA" --title "$tag" --notes "Built from domains.json at $GITHUB_SHA."
       - name: Update release branch
         if: steps.decide.outputs.publish == 'true'
         run: |

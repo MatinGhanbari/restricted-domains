@@ -80,6 +80,8 @@ For each list `<list>` (`blocked`, `sanctioned`, `all`):
 | `<list>.shadowrocket.list` | Shadowrocket rules, `DOMAIN-SUFFIX` and `DOMAIN`. |
 | `source.sha256` | SHA-256 of the `domains.json` the files were built from. |
 
+Empty files, such as a full-match list when there are no full entries, are available on the release branch and inside `restricted-domains.zip` on GitHub Releases. GitHub does not accept empty files as separate release assets.
+
 In `geosite.dat`, suffix entries use the root domain type and full entries use the full type.
 
 ## Usage

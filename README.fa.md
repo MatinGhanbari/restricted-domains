@@ -80,6 +80,8 @@ https://cdn.jsdelivr.net/gh/MatinGhanbari/restricted-domains@release/<file>
 | `<list>.shadowrocket.list` | قانون‌های Shadowrocket به شکل `DOMAIN-SUFFIX` و `DOMAIN`. |
 | `source.sha256` | مقدار SHA-256 فایل `domains.json` که خروجی‌ها از آن ساخته شده‌اند. |
 
+فایل‌های خالی، مثلاً فهرست full وقتی هیچ رکورد full وجود ندارد، روی branch به نام release و داخل فایل `restricted-domains.zip` در GitHub Releases قرار دارند. GitHub فایل خالی را به‌عنوان فایل جداگانهٔ Release نمی‌پذیرد.
+
 در `geosite.dat` رکوردهای suffix با نوع root domain و رکوردهای full با نوع full ذخیره می‌شوند.
 
 ## نحوه‌ی استفاده
