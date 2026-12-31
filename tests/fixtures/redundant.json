@@ -1,0 +1,17 @@
+[
+  {
+    "domain": "example.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "a.b.example.com",
+    "category": [
+      "blocked",
+      "sanctioned"
+    ],
+    "added": "2026-12-31"
+  }
+]

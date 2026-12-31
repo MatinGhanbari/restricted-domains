@@ -1,0 +1,40 @@
+[
+  {
+    "domain": "alpha.example",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "beta.example",
+    "category": [
+      "sanctioned"
+    ],
+    "match": "full",
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "gamma.example",
+    "category": [
+      "blocked",
+      "sanctioned"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "delta.example",
+    "category": [
+      "sanctioned"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "login.beta.example",
+    "category": [
+      "blocked"
+    ],
+    "match": "full",
+    "added": "2026-12-31"
+  }
+]

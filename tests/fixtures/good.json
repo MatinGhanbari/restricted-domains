@@ -1,0 +1,47 @@
+[
+  {
+    "domain": "example.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "exact.example.org",
+    "category": [
+      "sanctioned"
+    ],
+    "match": "full",
+    "added": "2026-12-31",
+    "note": "https://example.org/notice"
+  },
+  {
+    "domain": "both.example.net",
+    "category": [
+      "blocked",
+      "sanctioned"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "sub.exact.example.org",
+    "category": [
+      "sanctioned"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "child.example.com",
+    "category": [
+      "sanctioned"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "xn--mgbh0fb.example",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31"
+  }
+]

@@ -1,0 +1,54 @@
+name: Report a domain
+description: Suggest a domain to add to or remove from the list.
+title: "Domain report: "
+labels: ["domain-report"]
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: Domain
+      description: Lowercase hostname, without scheme, path or port.
+      placeholder: example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: blocked means filtered from inside Iran. sanctioned means the site itself blocks users in Iran.
+      multiple: true
+      options:
+        - blocked
+        - sanctioned
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: Add or remove
+      options:
+        - Add
+        - Remove
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or source
+      description: What you observed, or a link to a measurement, news report or notice from the service.
+    validations:
+      required: true
+  - type: input
+    id: isp
+    attributes:
+      label: ISP and city
+      description: Optional. For example, an ISP name and city in Iran.
+    validations:
+      required: false
+  - type: input
+    id: observed
+    attributes:
+      label: Date observed
+      placeholder: YYYY-MM-DD
+    validations:
+      required: false

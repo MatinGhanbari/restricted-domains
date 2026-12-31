@@ -1,0 +1,22 @@
+[
+  {
+    "domain": "example.com",
+    "category": [
+      "filtered"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "example.org",
+    "category": [],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "example.net",
+    "category": [
+      "blocked",
+      "blocked"
+    ],
+    "added": "2026-12-31"
+  }
+]

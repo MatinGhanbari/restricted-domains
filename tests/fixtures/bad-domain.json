@@ -1,0 +1,30 @@
+[
+  {
+    "domain": "https://example.com/path",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "Example.org",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "example.net:443",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "domain": "مثال.ir",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31"
+  }
+]
