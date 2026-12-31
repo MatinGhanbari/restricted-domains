@@ -1,0 +1,4 @@
+docker.io
+oracle.com
+trello.com
+zoom.us

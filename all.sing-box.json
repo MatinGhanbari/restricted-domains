@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bbc.com",
+        "discord.com",
+        "docker.io",
+        "dw.com",
+        "facebook.com",
+        "instagram.com",
+        "netflix.com",
+        "oracle.com",
+        "quora.com",
+        "reddit.com",
+        "signal.org",
+        "soundcloud.com",
+        "t.me",
+        "telegram.org",
+        "tiktok.com",
+        "torproject.org",
+        "trello.com",
+        "tumblr.com",
+        "twitch.tv",
+        "twitter.com",
+        "vimeo.com",
+        "vk.com",
+        "x.com",
+        "youtube.com",
+        "zoom.us"
+      ]
+    }
+  ]
+}

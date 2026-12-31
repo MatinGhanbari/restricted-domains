@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "docker.io",
+        "oracle.com",
+        "trello.com",
+        "zoom.us"
+      ]
+    }
+  ]
+}

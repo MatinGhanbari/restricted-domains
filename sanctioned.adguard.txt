@@ -1,0 +1,4 @@
+[/docker.io/]UPSTREAM
+[/oracle.com/]UPSTREAM
+[/trello.com/]UPSTREAM
+[/zoom.us/]UPSTREAM
