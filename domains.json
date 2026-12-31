@@ -1,1 +1,202 @@
-[]
+[
+  {
+    "domain": "bbc.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231193240.639156_IR_webconnectivity_94ffa1cb0c8cb380"
+  },
+  {
+    "domain": "discord.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231174638.363221_IR_webconnectivity_68703406d1f84861"
+  },
+  {
+    "domain": "docker.io",
+    "category": [
+      "sanctioned"
+    ],
+    "added": "2026-12-31",
+    "note": "https://github.com/werf/werf/discussions/6166"
+  },
+  {
+    "domain": "dw.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231164829.069049_IR_webconnectivity_bc52817ec4095d98"
+  },
+  {
+    "domain": "facebook.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231193252.504177_IR_webconnectivity_73040a2d4bdef1a0"
+  },
+  {
+    "domain": "instagram.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231193133.948954_IR_webconnectivity_afcb990b14e9b469"
+  },
+  {
+    "domain": "netflix.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231133702.049372_IR_webconnectivity_44f00b96356dd3de"
+  },
+  {
+    "domain": "oracle.com",
+    "category": [
+      "sanctioned"
+    ],
+    "added": "2026-12-31",
+    "note": "https://www.oracle.com/corporate/security-practices/corporate/governance/global-trade-compliance/"
+  },
+  {
+    "domain": "quora.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231173854.635854_IR_webconnectivity_d26fb6879a2e6ecf"
+  },
+  {
+    "domain": "reddit.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231164759.080531_IR_webconnectivity_9adf887c5b68a774"
+  },
+  {
+    "domain": "signal.org",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231174206.041037_IR_webconnectivity_14680ac3a3956bce"
+  },
+  {
+    "domain": "soundcloud.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231180302.337310_IR_webconnectivity_3b643da13f668f23"
+  },
+  {
+    "domain": "t.me",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231172308.182211_IR_webconnectivity_2936d798d5d22857"
+  },
+  {
+    "domain": "telegram.org",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231164824.503601_IR_webconnectivity_f29ac949e0deabce"
+  },
+  {
+    "domain": "tiktok.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231174104.795259_IR_webconnectivity_151b3a63303316c8"
+  },
+  {
+    "domain": "torproject.org",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231113757.830389_IR_webconnectivity_3d62ff89840bfa65"
+  },
+  {
+    "domain": "trello.com",
+    "category": [
+      "sanctioned"
+    ],
+    "added": "2026-12-31",
+    "note": "https://support.atlassian.com/trello/docs/sanctioned-countries/"
+  },
+  {
+    "domain": "tumblr.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231134435.705780_IR_webconnectivity_f2dae6a4c5f67cf4"
+  },
+  {
+    "domain": "twitch.tv",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231174121.252073_IR_webconnectivity_47efae47f3f3d50c"
+  },
+  {
+    "domain": "twitter.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231193049.588796_IR_webconnectivity_10c9f03746168fe6"
+  },
+  {
+    "domain": "vimeo.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231174251.608677_IR_webconnectivity_ab8da1a04282ff9d"
+  },
+  {
+    "domain": "vk.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231172802.739141_IR_webconnectivity_dc66888782b08219"
+  },
+  {
+    "domain": "x.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231174151.708465_IR_webconnectivity_1cbf7c139f157d24"
+  },
+  {
+    "domain": "youtube.com",
+    "category": [
+      "blocked"
+    ],
+    "added": "2026-12-31",
+    "note": "https://explorer.ooni.org/m/20261231193223.980612_IR_webconnectivity_733e7d77118cb717"
+  },
+  {
+    "domain": "zoom.us",
+    "category": [
+      "sanctioned"
+    ],
+    "added": "2026-12-31",
+    "note": "https://support.zoom.us/hc/en-us/articles/203806119-Restricted-countries-or-regions"
+  }
+]
